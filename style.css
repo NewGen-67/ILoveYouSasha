@@ -449,7 +449,7 @@ body {
 /* ---------- Мобильные ---------- */
 @media (max-width: 640px) {
   .album { width: min(360px, 82vw); }
-  .nav { width: 46px; height: 46px; top: auto; bottom: -12px; translate: none; }
+  .nav { width: 46px; height: 46px; top: auto; bottom: -28px; translate: none; }
   .nav.prev { left: 8px; }
   .nav.next { right: 8px; }
   .under { margin-top: 34px; }
