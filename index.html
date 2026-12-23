@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Любимости ❤</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ff6b9d' d='M12 21s-7.5-4.6-9.7-9C.6 8.6 2.6 4.8 6.2 4.8c2 0 3.6 1.1 4.6 2.7 1-1.6 2.6-2.7 4.6-2.7 3.6 0 5.6 3.8 3.9 7.2C19.5 16.4 12 21 12 21z'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Фон из сердечек -->
+  <canvas id="hearts-canvas" aria-hidden="true"></canvas>
+
+  <main class="page">
+    <header class="top">
+      <h1 class="title">Привет, любимая</h1>
+      <p class="subtitle">Я хочу тебе сказать...</p>
+    </header>
+
+    <section class="album-wrap" aria-label="Фотоальбом">
+      <div class="album">
+        <button class="nav prev" id="prevBtn" aria-label="Предыдущее фото">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M15.4 5.4 8.8 12l6.6 6.6 1.4-1.4L11.6 12l5.2-5.2z"/></svg>
+        </button>
+
+        <div class="polaroid" id="polaroid">
+          <span class="tape" aria-hidden="true"></span>
+          <div class="photo-frame" id="photoFrame">
+            <img id="photo" src="photos/1.jpg" alt="Фото 1" draggable="false" />
+            <span class="shine" aria-hidden="true"></span>
+          </div>
+          <a class="final-slide" id="finalSlide" href="text.html" aria-label="Нажми и открой страницу с текстом" hidden>
+            <span class="final-heart" aria-hidden="true">❤</span>
+            <span class="final-label">нажми</span>
+          </a>
+          <p class="caption" id="caption">Ты — моё самое любимое чудо ✨</p>
+          <span class="mini-heart" aria-hidden="true">❤</span>
+        </div>
+
+        <button class="nav next" id="nextBtn" aria-label="Следующее фото">
+          <svg viewBox="0 0 24 24" width="22" height="22"><path fill="currentColor" d="M8.6 5.4 7.2 6.8 12.4 12l-5.2 5.2 1.4 1.4L15.2 12z"/></svg>
+        </button>
+      </div>
+
+      <div class="under">
+        <div class="counter" id="counter">01 / 09</div>
+        <div class="dots" id="dots" role="tablist" aria-label="Выбор фото"></div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button class="love-btn" id="loveBtn">✨ комплимент ✨</button>
+    </div>
+
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+  <script src="tracker.js"></script>
+</body>
+</html>
