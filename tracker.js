@@ -1,6 +1,8 @@
-const TRACKING_PAGE = location.pathname.endsWith("text.html")
-  ? "text.html"
-  : "index.html";
+const pathname = location.pathname.replace(/\/+$/, "");
+const TRACKING_PAGE =
+  pathname === "/text" || pathname.endsWith("/text.html")
+    ? "text.html"
+    : "index.html";
 
 const STORAGE_KEY = "telegramTrackingState";
 let state = loadState();
